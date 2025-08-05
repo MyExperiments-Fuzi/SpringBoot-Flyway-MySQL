@@ -17,5 +17,5 @@ public class Book {
   @Id
   private String isbn;
 
-  private String titile;
+  private String title;
 }
